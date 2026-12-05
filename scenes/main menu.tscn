@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://ce2u3y3yteqy1"]
+
+[ext_resource type="Texture2D" uid="uid://djvk6pg51qrkf" path="res://assets/embassygamemainmenu.png" id="1_5hgee"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oy07q"]
+bg_color = Color(0.34023103, 0.21283135, 0.070259966, 1)
+border_width_left = 5
+border_width_bottom = 5
+border_color = Color(0.04303915, 0.043039158, 0.043039113, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 33.0
+expand_margin_right = 33.0
+shadow_color = Color(0, 0, 0, 0.80784315)
+shadow_size = 5
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_12vek"]
+bg_color = Color(0.20362052, 0.11900584, 0.0277526, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xsilq"]
+bg_color = Color(0.34117648, 0.21176471, 0.07058824, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5a6dn"]
+bg_color = Color(0.31079894, 0.42660746, 0.10717011, 1)
+border_width_left = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 33.0
+expand_margin_right = 33.0
+shadow_color = Color(0, 0, 0, 0.80784315)
+shadow_size = 5
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c1qw6"]
+bg_color = Color(0.20036447, 0.27930954, 0.056318663, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ljdde"]
+bg_color = Color(0.30980393, 0.42745098, 0.105882354, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="mainmenu" type="Node2D" unique_id=346656941]
+
+[node name="background" type="TextureRect" parent="." unique_id=1556382283]
+offset_right = 1680.0
+offset_bottom = 1050.0
+scale = Vector2(0.68599266, 0.61695427)
+texture = ExtResource("1_5hgee")
+
+[node name="start" type="Button" parent="." unique_id=424855255]
+offset_left = 53.0
+offset_top = 302.0
+offset_right = 414.8144
+offset_bottom = 458.0
+scale = Vector2(0.29296786, 0.29296786)
+theme_override_colors/font_color = Color(0.81170416, 0.5438464, 0.23484081, 1)
+theme_override_colors/font_pressed_color = Color(0.8117647, 0.54509807, 0.23529412, 1)
+theme_override_colors/font_hover_color = Color(0.8117647, 0.54509807, 0.23529412, 1)
+theme_override_font_sizes/font_size = 108
+theme_override_styles/normal = SubResource("StyleBoxFlat_oy07q")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_12vek")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xsilq")
+text = "Start"
+
+[node name="quit" type="Button" parent="." unique_id=15293287]
+offset_left = 53.0
+offset_top = 350.0
+offset_right = 421.35403
+offset_bottom = 506.0
+scale = Vector2(0.2877666, 0.2877666)
+theme_override_colors/font_color = Color(0.5292136, 0.71932876, 0.19110566, 1)
+theme_override_colors/font_pressed_color = Color(0.5294118, 0.7176471, 0.19215687, 1)
+theme_override_colors/font_hover_color = Color(0.5294118, 0.7176471, 0.19215687, 1)
+theme_override_font_sizes/font_size = 108
+theme_override_styles/normal = SubResource("StyleBoxFlat_5a6dn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_c1qw6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ljdde")
+text = "Quit"

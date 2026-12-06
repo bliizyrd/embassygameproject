@@ -1,3 +1,120 @@
 [gd_scene format=3 uid="uid://djv1s5fg157xg"]
 
+[ext_resource type="Texture2D" uid="uid://bypksp8gnffma" path="res://assets/embassygameloadingscreen.png" id="1_21nye"]
+[ext_resource type="Script" uid="uid://dgd5o1otb7x50" path="res://scenes/levelscene.gd" id="1_lls68"]
+[ext_resource type="FontFile" uid="uid://cbyhdxqi5axgg" path="res://assets/Ubuntu/Ubuntu-Medium.ttf" id="3_17jo7"]
+[ext_resource type="Texture2D" uid="uid://c554hmfuesqag" path="res://icon.svg" id="3_cau28"]
+
+[sub_resource type="Animation" id="Animation_17jo7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 376)]
+}
+
+[sub_resource type="Animation" id="Animation_1d22a"]
+resource_name = "flowing"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 376), Vector2(1150, 376)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gjo8t"]
+_data = {
+&"RESET": SubResource("Animation_17jo7"),
+&"flowing": SubResource("Animation_1d22a")
+}
+
 [node name="loadingscreen" type="Node2D" unique_id=101808666]
+script = ExtResource("1_lls68")
+
+[node name="loadingbackground" type="TextureRect" parent="." unique_id=55756499]
+offset_left = 1.0
+offset_right = 1681.0
+offset_bottom = 1050.0
+scale = Vector2(0.68503904, 0.6172683)
+texture = ExtResource("1_21nye")
+
+[node name="timer" type="RichTextLabel" parent="." unique_id=230368768]
+offset_top = 376.0
+offset_right = 342.58984
+offset_bottom = 524.5369
+scale = Vector2(0.47786587, 0.47786587)
+theme_override_colors/default_color = Color(2.9359758e-06, 0.4369525, 0.62237585, 1)
+theme_override_colors/font_outline_color = Color(0.13865241, 0.29312754, 0.15014416, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.654902)
+theme_override_constants/shadow_outline_size = 8
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("3_17jo7")
+theme_override_font_sizes/normal_font_size = 108
+text = "Timer"
+fit_content = true
+autowrap_mode = 0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="timer" unique_id=1686905101]
+libraries/ = SubResource("AnimationLibrary_gjo8t")
+autoplay = &"flowing"
+
+[node name="level" type="RichTextLabel" parent="." unique_id=247821434]
+offset_left = 384.0
+offset_top = 564.0
+offset_right = 752.3698
+offset_bottom = 716.5899
+scale = Vector2(0.51531434, 0.5091009)
+theme_override_colors/default_color = Color(0.23158875, 0.32890984, 0.07709748, 1)
+theme_override_colors/font_outline_color = Color(0.06880034, 0.26646015, 0.304883, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.654902)
+theme_override_constants/shadow_outline_size = 8
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 8
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("3_17jo7")
+theme_override_font_sizes/normal_font_size = 108
+text = "Level"
+
+[node name="lifeiconcontainer" type="HBoxContainer" parent="." unique_id=1257814895]
+offset_left = 380.0
+offset_top = 502.00003
+offset_right = 1100.0
+offset_bottom = 630.0
+scale = Vector2(0.45276567, 0.45276567)
+theme_override_constants/separation = 20
+
+[node name="lifeicon" type="TextureRect" parent="lifeiconcontainer" unique_id=1217771559]
+layout_mode = 2
+texture = ExtResource("3_cau28")
+
+[node name="lifeicon2" type="TextureRect" parent="lifeiconcontainer" unique_id=1445538876]
+layout_mode = 2
+texture = ExtResource("3_cau28")
+
+[node name="lifeicon3" type="TextureRect" parent="lifeiconcontainer" unique_id=1669556327]
+layout_mode = 2
+texture = ExtResource("3_cau28")
+
+[node name="lifeicon4" type="TextureRect" parent="lifeiconcontainer" unique_id=1933289245]
+layout_mode = 2
+texture = ExtResource("3_cau28")
+
+[node name="lifeicon5" type="TextureRect" parent="lifeiconcontainer" unique_id=387619465]
+layout_mode = 2
+texture = ExtResource("3_cau28")

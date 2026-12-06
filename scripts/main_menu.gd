@@ -1,7 +1,8 @@
 extends Node2D
 
-
-
+func _ready() -> void:
+	Globalscript.lives = 5
+	Globalscript.minigames_done = 0
 
 
 func _on_start_pressed() -> void:

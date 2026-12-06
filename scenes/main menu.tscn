@@ -70,6 +70,20 @@ offset_bottom = 1050.0
 scale = Vector2(0.68599266, 0.61695427)
 texture = ExtResource("1_5hgee")
 
+[node name="Label" type="Label" parent="." unique_id=1295762322]
+offset_left = 60.999996
+offset_top = 444.0
+offset_right = 768.0
+offset_bottom = 592.0
+scale = Vector2(0.6014506, 0.6106136)
+theme_override_colors/font_color = Color(0.25860953, 0.5557871, 0.6672843, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.29954746, 0.29954746, 0.29954743, 1)
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 108
+text = "SunnyMoney."
+
 [node name="start" type="Button" parent="." unique_id=424855255]
 offset_left = 53.0
 offset_top = 302.0
@@ -86,9 +100,9 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_xsilq")
 text = "Start"
 
 [node name="quit" type="Button" parent="." unique_id=15293287]
-offset_left = 53.0
+offset_left = 407.0
 offset_top = 350.0
-offset_right = 421.35403
+offset_right = 775.354
 offset_bottom = 506.0
 scale = Vector2(0.2877666, 0.2877666)
 theme_override_colors/font_color = Color(0.5292136, 0.71932876, 0.19110566, 1)

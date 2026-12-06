@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bypksp8gnffma" path="res://assets/embassygameloadingscreen.png" id="1_21nye"]
 [ext_resource type="Script" uid="uid://dgd5o1otb7x50" path="res://scenes/levelscene.gd" id="1_lls68"]
 [ext_resource type="FontFile" uid="uid://cbyhdxqi5axgg" path="res://assets/Ubuntu/Ubuntu-Medium.ttf" id="3_17jo7"]
-[ext_resource type="Texture2D" uid="uid://c554hmfuesqag" path="res://icon.svg" id="3_cau28"]
+[ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoinicon.png" id="4_17jo7"]
 
 [sub_resource type="Animation" id="Animation_17jo7"]
 length = 0.001
@@ -101,20 +101,20 @@ theme_override_constants/separation = 20
 
 [node name="lifeicon" type="TextureRect" parent="lifeiconcontainer" unique_id=1217771559]
 layout_mode = 2
-texture = ExtResource("3_cau28")
+texture = ExtResource("4_17jo7")
 
 [node name="lifeicon2" type="TextureRect" parent="lifeiconcontainer" unique_id=1445538876]
 layout_mode = 2
-texture = ExtResource("3_cau28")
+texture = ExtResource("4_17jo7")
 
 [node name="lifeicon3" type="TextureRect" parent="lifeiconcontainer" unique_id=1669556327]
 layout_mode = 2
-texture = ExtResource("3_cau28")
+texture = ExtResource("4_17jo7")
 
 [node name="lifeicon4" type="TextureRect" parent="lifeiconcontainer" unique_id=1933289245]
 layout_mode = 2
-texture = ExtResource("3_cau28")
+texture = ExtResource("4_17jo7")
 
 [node name="lifeicon5" type="TextureRect" parent="lifeiconcontainer" unique_id=387619465]
 layout_mode = 2
-texture = ExtResource("3_cau28")
+texture = ExtResource("4_17jo7")

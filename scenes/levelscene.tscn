@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bypksp8gnffma" path="res://assets/embassygameloadingscreen.png" id="1_21nye"]
 [ext_resource type="Script" uid="uid://dgd5o1otb7x50" path="res://scripts/levelscene.gd" id="1_lls68"]
 [ext_resource type="FontFile" uid="uid://cbyhdxqi5axgg" path="res://assets/Ubuntu/Ubuntu-Medium.ttf" id="3_17jo7"]
-[ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoinicon.png" id="4_17jo7"]
+[ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoiniconnew.png" id="4_17jo7"]
 
 [sub_resource type="Animation" id="Animation_17jo7"]
 length = 0.001

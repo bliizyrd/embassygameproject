@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cw68aum5jd5xk"]
 
 [ext_resource type="Script" uid="uid://bs71fpqffuwhw" path="res://scripts/coin.gd" id="1_i64fm"]
-[ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoinicon.png" id="2_11l1o"]
+[ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoiniconnew.png" id="2_i64fm"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yu5tm"]
 radius = 50.0
@@ -10,7 +10,7 @@ radius = 50.0
 script = ExtResource("1_i64fm")
 
 [node name="coinshape" type="Sprite2D" parent="." unique_id=1998381864]
-texture = ExtResource("2_11l1o")
+texture = ExtResource("2_i64fm")
 
 [node name="coinbody" type="CollisionShape2D" parent="." unique_id=1099445739]
 position = Vector2(-1, -3)

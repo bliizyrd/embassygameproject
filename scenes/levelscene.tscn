@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://djv1s5fg157xg"]
 
 [ext_resource type="Texture2D" uid="uid://bypksp8gnffma" path="res://assets/embassygameloadingscreen.png" id="1_21nye"]
-[ext_resource type="Script" uid="uid://dgd5o1otb7x50" path="res://scenes/levelscene.gd" id="1_lls68"]
+[ext_resource type="Script" uid="uid://dgd5o1otb7x50" path="res://scripts/levelscene.gd" id="1_lls68"]
 [ext_resource type="FontFile" uid="uid://cbyhdxqi5axgg" path="res://assets/Ubuntu/Ubuntu-Medium.ttf" id="3_17jo7"]
 [ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoinicon.png" id="4_17jo7"]
 
@@ -91,7 +91,7 @@ theme_override_fonts/normal_font = ExtResource("3_17jo7")
 theme_override_font_sizes/normal_font_size = 108
 text = "Level"
 
-[node name="lifeiconcontainer" type="HBoxContainer" parent="." unique_id=1257814895]
+[node name="coiniconcontainer" type="HBoxContainer" parent="." unique_id=1257814895]
 offset_left = 380.0
 offset_top = 502.00003
 offset_right = 1100.0
@@ -99,22 +99,22 @@ offset_bottom = 630.0
 scale = Vector2(0.45276567, 0.45276567)
 theme_override_constants/separation = 20
 
-[node name="lifeicon" type="TextureRect" parent="lifeiconcontainer" unique_id=1217771559]
+[node name="coinicon" type="TextureRect" parent="coiniconcontainer" unique_id=1217771559]
 layout_mode = 2
 texture = ExtResource("4_17jo7")
 
-[node name="lifeicon2" type="TextureRect" parent="lifeiconcontainer" unique_id=1445538876]
+[node name="coinicon2" type="TextureRect" parent="coiniconcontainer" unique_id=1445538876]
 layout_mode = 2
 texture = ExtResource("4_17jo7")
 
-[node name="lifeicon3" type="TextureRect" parent="lifeiconcontainer" unique_id=1669556327]
+[node name="coinicon3" type="TextureRect" parent="coiniconcontainer" unique_id=1669556327]
 layout_mode = 2
 texture = ExtResource("4_17jo7")
 
-[node name="lifeicon4" type="TextureRect" parent="lifeiconcontainer" unique_id=1933289245]
+[node name="coinicon4" type="TextureRect" parent="coiniconcontainer" unique_id=1933289245]
 layout_mode = 2
 texture = ExtResource("4_17jo7")
 
-[node name="lifeicon5" type="TextureRect" parent="lifeiconcontainer" unique_id=387619465]
+[node name="coinicon5" type="TextureRect" parent="coiniconcontainer" unique_id=387619465]
 layout_mode = 2
 texture = ExtResource("4_17jo7")

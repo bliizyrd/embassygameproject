@@ -1,7 +1,8 @@
 extends Node
 
-
-func _process(_delta: float) -> void:
-	pass
 var minigames_done = 0 # track how many minigames done
-var lives = 5 # track how many lives left, also affecting lifeicon appearing
+var coins = 0 # track how many coins in total, also affecting coinicon appearing
+
+func reset_run() -> void:
+	minigames_done = 0
+	coins = 0

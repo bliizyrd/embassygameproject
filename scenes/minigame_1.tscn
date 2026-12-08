@@ -1,3 +1,179 @@
 [gd_scene format=3 uid="uid://c63c47ddcq7i0"]
 
+[ext_resource type="Texture2D" uid="uid://dbn1sjj8671d5" path="res://assets/embassygamelevel1screen.png" id="1_tk6fs"]
+[ext_resource type="Script" uid="uid://davj7ojbkgo3s" path="res://scripts/minigame_1.gd" id="1_v5ebm"]
+[ext_resource type="Texture2D" uid="uid://b52flwd0buc7o" path="res://assets/embassygameplatformtexture.png" id="2_lmjug"]
+[ext_resource type="PackedScene" uid="uid://cpxandrg3l3d0" path="res://scenes/player.tscn" id="2_og05i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0eh81"]
+size = Vector2(78, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uq4ul"]
+size = Vector2(120, 20)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yu5tm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yu5tm"]
+size = Vector2(116, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diwod"]
+size = Vector2(80, 20)
+
+[sub_resource type="Animation" id="Animation_og05i"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(331, 338)]
+}
+
+[sub_resource type="Animation" id="Animation_lmjug"]
+resource_name = "moving up and down"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(331, 338), Vector2(331, 110)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_v5ebm"]
+_data = {
+&"RESET": SubResource("Animation_og05i"),
+&"moving up and down": SubResource("Animation_lmjug")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7wgwx"]
+size = Vector2(178, 20)
+
 [node name="minigame_1" type="Node2D" unique_id=1062972476]
+script = ExtResource("1_v5ebm")
+
+[node name="background" type="TextureRect" parent="." unique_id=132226211]
+offset_right = 1152.0
+offset_bottom = 648.0
+scale = Vector2(0.6857499, 0.6171488)
+texture = ExtResource("1_tk6fs")
+
+[node name="startplatform" type="StaticBody2D" parent="." unique_id=978824089]
+position = Vector2(41, 474)
+
+[node name="startplatformtexture" type="Sprite2D" parent="startplatform" unique_id=1783224700]
+position = Vector2(3.0994415e-06, -12.999984)
+scale = Vector2(0.19500002, 0.13499996)
+texture = ExtResource("2_lmjug")
+
+[node name="startplatformbody" type="CollisionShape2D" parent="startplatform" unique_id=1241238545]
+shape = SubResource("RectangleShape2D_0eh81")
+
+[node name="platform2" type="StaticBody2D" parent="." unique_id=999203855]
+position = Vector2(251, 416)
+
+[node name="platform2texture" type="Sprite2D" parent="platform2" unique_id=106082588]
+position = Vector2(8.34465e-07, 1.5258789e-05)
+scale = Vector2(0.305, 0.20750001)
+texture = ExtResource("2_lmjug")
+
+[node name="platform2body" type="CollisionShape2D" parent="platform2" unique_id=1561931083]
+shape = SubResource("RectangleShape2D_uq4ul")
+one_way_collision = true
+one_way_collision_margin = 8.0
+debug_color = Color(0, 0.6368282, 0.74452174, 0.41960785)
+
+[node name="player" parent="." unique_id=1397679239 instance=ExtResource("2_og05i")]
+position = Vector2(56, 376.99997)
+
+[node name="worldboundary1" type="StaticBody2D" parent="." unique_id=133480468]
+rotation = 1.5716171
+
+[node name="worldboundary1body" type="CollisionShape2D" parent="worldboundary1" unique_id=1484820160]
+shape = SubResource("WorldBoundaryShape2D_yu5tm")
+
+[node name="worldboundary2" type="StaticBody2D" parent="." unique_id=498866044]
+position = Vector2(590, 647.99994)
+rotation = 0.0062497854
+
+[node name="worldboundary2body" type="CollisionShape2D" parent="worldboundary2" unique_id=1848350365]
+position = Vector2(-0.2562392, -40.99914)
+shape = SubResource("WorldBoundaryShape2D_yu5tm")
+
+[node name="platform3" type="StaticBody2D" parent="." unique_id=282560843]
+position = Vector2(432, 374)
+
+[node name="platform3texture" type="Sprite2D" parent="platform3" unique_id=1472834687]
+position = Vector2(2.3841858e-06, 1.4305115e-05)
+scale = Vector2(0.31000006, 0.19500002)
+texture = ExtResource("2_lmjug")
+
+[node name="platform3body" type="CollisionShape2D" parent="platform3" unique_id=1185160623]
+shape = SubResource("RectangleShape2D_yu5tm")
+one_way_collision = true
+one_way_collision_margin = 8.0
+
+[node name="movingplatform" type="StaticBody2D" parent="." unique_id=416247708]
+position = Vector2(331, 338)
+
+[node name="movingplatformtexture" type="Sprite2D" parent="movingplatform" unique_id=1106182653]
+position = Vector2(0, 1.9073486e-06)
+scale = Vector2(0.2, 0.12999998)
+texture = ExtResource("2_lmjug")
+
+[node name="movingplatformbody" type="CollisionShape2D" parent="movingplatform" unique_id=1734606631]
+shape = SubResource("RectangleShape2D_diwod")
+one_way_collision = true
+one_way_collision_margin = 8.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="movingplatform" unique_id=97295592]
+libraries/ = SubResource("AnimationLibrary_v5ebm")
+autoplay = &"moving up and down"
+
+[node name="platform4" type="StaticBody2D" parent="." unique_id=1749074144]
+position = Vector2(112, 138)
+
+[node name="platform4texture" type="Sprite2D" parent="platform4" unique_id=1345490984]
+scale = Vector2(0.46999997, 0.18499996)
+texture = ExtResource("2_lmjug")
+
+[node name="platform4body" type="CollisionShape2D" parent="platform4" unique_id=1665360573]
+shape = SubResource("RectangleShape2D_7wgwx")
+one_way_collision = true
+one_way_collision_margin = 8.0
+
+[node name="platform5" type="StaticBody2D" parent="." unique_id=1314719169]
+position = Vector2(552, 138)
+
+[node name="platform5texture" type="Sprite2D" parent="platform5" unique_id=682371050]
+position = Vector2(1.13248825e-05, 0)
+scale = Vector2(0.45000008, 0.18499997)
+texture = ExtResource("2_lmjug")
+
+[node name="platform5body" type="CollisionShape2D" parent="platform5" unique_id=261873017]
+shape = SubResource("RectangleShape2D_7wgwx")
+one_way_collision = true
+one_way_collision_margin = 8.0
+
+[node name="endplatform" type="StaticBody2D" parent="." unique_id=579992380]
+position = Vector2(813, 402)
+
+[node name="endplatformtexture" type="Sprite2D" parent="endplatform" unique_id=1110122630]
+scale = Vector2(0.45000014, 0.20500001)
+texture = ExtResource("2_lmjug")
+
+[node name="endplatformbody" type="CollisionShape2D" parent="endplatform" unique_id=1500328383]
+shape = SubResource("RectangleShape2D_7wgwx")
+one_way_collision = true
+one_way_collision_margin = 8.0

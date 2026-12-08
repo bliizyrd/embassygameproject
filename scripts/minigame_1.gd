@@ -1,11 +1,25 @@
 extends Node2D
 
+@onready var themedtimer: Node2D = $themedtimer
 
-# Called when the node enters the scene tree for the first time.
+@export var duration = 10.0 #seconds the minigame lasts for
+
+var timer_end = false
+var finished = false
+
 func _ready() -> void:
-	pass # Replace with function body.
+	await themedtimer.Timer(duration)
+	_end_minigame(true)
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _process(_delta: float) -> void:
+	if not finished and get_tree().get_nodes_in_group("coin").is_empty():
+		_end_minigame(false)
+
+
+func _end_minigame(retry: bool) -> void:
+	if finished:
+		return
+	finished = true
+	Globalscript.retry = retry
+	get_tree().change_scene_to_file("res://scenes/levelscene.tscn")

@@ -14,8 +14,10 @@ var time
 
 func _ready() -> void:
 	await Timer(4.0)
-
-	if Globalscript.minigames_done < 2: 
+	if Globalscript.retry:
+		Globalscript.retry = false
+		get_tree().change_scene_to_file("res://scenes/minigame_" + str(Globalscript.minigames_done) + ".tscn")
+	elif Globalscript.minigames_done < 2: 
 		Globalscript.minigames_done = max(Globalscript.minigames_done + 1, 1)
 		get_tree().change_scene_to_file("res://scenes/minigame_" + str(Globalscript.minigames_done) + ".tscn")
 	elif Globalscript.coins >= 4:

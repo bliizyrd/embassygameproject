@@ -6,6 +6,7 @@ func _ready() -> void:
 
 
 func _on_start_pressed() -> void:
+	Globalscript.reset_run()
 	get_tree().change_scene_to_file("res://scenes/levelscene.tscn")
 
 

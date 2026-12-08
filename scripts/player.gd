@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 
 const SPEED = 400.0
-const JUMP_VELOCITY = -350.0
+const JUMP_VELOCITY = -320.0
 
 func respawn():
 	self.global_position = Vector2(56, 377)

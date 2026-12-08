@@ -13,7 +13,7 @@ script = ExtResource("1_i64fm")
 texture = ExtResource("2_i64fm")
 
 [node name="coinbody" type="CollisionShape2D" parent="." unique_id=1099445739]
-position = Vector2(-1, -3)
+position = Vector2(1.1920929e-07, -1.7053026e-13)
 scale = Vector2(0.9297974, 1.0464064)
 shape = SubResource("CircleShape2D_yu5tm")
 

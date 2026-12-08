@@ -4,6 +4,9 @@
 [ext_resource type="Script" uid="uid://davj7ojbkgo3s" path="res://scripts/minigame_1.gd" id="1_v5ebm"]
 [ext_resource type="Texture2D" uid="uid://b52flwd0buc7o" path="res://assets/embassygameplatformtexture.png" id="2_lmjug"]
 [ext_resource type="PackedScene" uid="uid://cpxandrg3l3d0" path="res://scenes/player.tscn" id="2_og05i"]
+[ext_resource type="PackedScene" uid="uid://cw68aum5jd5xk" path="res://scenes/coin.tscn" id="5_fa05o"]
+[ext_resource type="PackedScene" uid="uid://ddqf6wue4nak4" path="res://scenes/killzone.tscn" id="6_j1cg4"]
+[ext_resource type="PackedScene" uid="uid://c7wcp5ym2o7q5" path="res://scenes/themedtimer.tscn" id="7_vc5od"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0eh81"]
 size = Vector2(78, 20)
@@ -60,6 +63,80 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7wgwx"]
 size = Vector2(178, 20)
 
+[sub_resource type="Animation" id="Animation_fa05o"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(113, 91)]
+}
+
+[sub_resource type="Animation" id="Animation_j1cg4"]
+resource_name = "coin float"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(113, 91), Vector2(113, 80)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vc5od"]
+_data = {
+&"RESET": SubResource("Animation_fa05o"),
+&"coin float": SubResource("Animation_j1cg4")
+}
+
+[sub_resource type="Animation" id="Animation_vc5od"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(814.00006, 364)]
+}
+
+[sub_resource type="Animation" id="Animation_xpvfh"]
+resource_name = "coin float 2"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(814.00006, 364), Vector2(814, 375)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r58ir"]
+_data = {
+&"RESET": SubResource("Animation_vc5od"),
+&"coin float 2": SubResource("Animation_xpvfh")
+}
+
 [node name="minigame_1" type="Node2D" unique_id=1062972476]
 script = ExtResource("1_v5ebm")
 
@@ -103,14 +180,6 @@ rotation = 1.5716171
 [node name="worldboundary1body" type="CollisionShape2D" parent="worldboundary1" unique_id=1484820160]
 shape = SubResource("WorldBoundaryShape2D_yu5tm")
 
-[node name="worldboundary2" type="StaticBody2D" parent="." unique_id=498866044]
-position = Vector2(590, 647.99994)
-rotation = 0.0062497854
-
-[node name="worldboundary2body" type="CollisionShape2D" parent="worldboundary2" unique_id=1848350365]
-position = Vector2(-0.2562392, -40.99914)
-shape = SubResource("WorldBoundaryShape2D_yu5tm")
-
 [node name="platform3" type="StaticBody2D" parent="." unique_id=282560843]
 position = Vector2(432, 374)
 
@@ -151,7 +220,7 @@ texture = ExtResource("2_lmjug")
 [node name="platform4body" type="CollisionShape2D" parent="platform4" unique_id=1665360573]
 shape = SubResource("RectangleShape2D_7wgwx")
 one_way_collision = true
-one_way_collision_margin = 8.0
+one_way_collision_margin = 10.0
 
 [node name="platform5" type="StaticBody2D" parent="." unique_id=1314719169]
 position = Vector2(552, 138)
@@ -164,7 +233,7 @@ texture = ExtResource("2_lmjug")
 [node name="platform5body" type="CollisionShape2D" parent="platform5" unique_id=261873017]
 shape = SubResource("RectangleShape2D_7wgwx")
 one_way_collision = true
-one_way_collision_margin = 8.0
+one_way_collision_margin = 10.0
 
 [node name="endplatform" type="StaticBody2D" parent="." unique_id=579992380]
 position = Vector2(813, 402)
@@ -177,3 +246,25 @@ texture = ExtResource("2_lmjug")
 shape = SubResource("RectangleShape2D_7wgwx")
 one_way_collision = true
 one_way_collision_margin = 8.0
+
+[node name="coin" parent="." unique_id=384409258 instance=ExtResource("5_fa05o")]
+position = Vector2(113, 91)
+scale = Vector2(0.3785003, 0.33466357)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="coin" unique_id=322313438]
+libraries/ = SubResource("AnimationLibrary_vc5od")
+autoplay = &"coin float"
+
+[node name="coin2" parent="." unique_id=292105508 instance=ExtResource("5_fa05o")]
+position = Vector2(814.00006, 364)
+scale = Vector2(0.379, 0.379)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="coin2" unique_id=812154408]
+libraries/ = SubResource("AnimationLibrary_r58ir")
+autoplay = &"coin float 2"
+
+[node name="killzone" parent="." unique_id=1384473206 instance=ExtResource("6_j1cg4")]
+position = Vector2(578, 649)
+
+[node name="themedtimer" parent="." unique_id=683041476 instance=ExtResource("7_vc5od")]
+position = Vector2(722, 513)

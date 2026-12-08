@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c7wcp5ym2o7q5"]
+
+[ext_resource type="Script" uid="uid://jal1g2ec24jl" path="res://scripts/themedtimer.gd" id="1_1or6t"]
+[ext_resource type="FontFile" uid="uid://dh3vg3wkyagi6" path="res://assets/Ubuntu/Ubuntu-BoldItalic.ttf" id="1_7apap"]
+
+[node name="themedtimer" type="Node2D" unique_id=683041476]
+script = ExtResource("1_1or6t")
+
+[node name="timer" type="RichTextLabel" parent="." unique_id=1184853224]
+offset_right = 693.0
+offset_bottom = 142.0
+scale = Vector2(0.63863045, 0.63863045)
+theme_override_fonts/normal_font = ExtResource("1_7apap")
+theme_override_font_sizes/normal_font_size = 108
+text = "Time Left: 20"

@@ -267,4 +267,4 @@ autoplay = &"coin float 2"
 position = Vector2(578, 649)
 
 [node name="themedtimer" parent="." unique_id=683041476 instance=ExtResource("7_vc5od")]
-position = Vector2(691, 513)
+position = Vector2(748, 556)

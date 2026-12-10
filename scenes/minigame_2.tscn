@@ -1,0 +1,443 @@
+[gd_scene format=3 uid="uid://b5ykgcx521m2g"]
+
+[ext_resource type="Script" uid="uid://ddetuidqpchtf" path="res://scripts/minigame_2.gd" id="1_eachr"]
+[ext_resource type="Texture2D" uid="uid://cl5d8wj8bf2mo" path="res://assets/embassygamelevel2screen.png" id="1_xdwh2"]
+[ext_resource type="PackedScene" uid="uid://cpxandrg3l3d0" path="res://scenes/player.tscn" id="2_ju4f3"]
+[ext_resource type="PackedScene" uid="uid://ddqf6wue4nak4" path="res://scenes/killzone.tscn" id="3_uiylj"]
+[ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoiniconnew.png" id="4_ksu6r"]
+[ext_resource type="Script" uid="uid://s2jp5v0aarst" path="res://scripts/checkpoint.gd" id="5_c3ytc"]
+[ext_resource type="PackedScene" uid="uid://cw68aum5jd5xk" path="res://scenes/coin.tscn" id="5_dqa6p"]
+[ext_resource type="PackedScene" uid="uid://c7wcp5ym2o7q5" path="res://scenes/themedtimer.tscn" id="8_6tcq3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yu5tm"]
+size = Vector2(96, 10)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yu5tm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0eh81"]
+size = Vector2(96, 20)
+
+[sub_resource type="Animation" id="Animation_dqa6p"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(188, 506)]
+}
+
+[sub_resource type="Animation" id="Animation_c3ytc"]
+resource_name = "movingplatform"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(188, 506), Vector2(188, 135)]
+}
+
+[sub_resource type="Animation" id="Animation_ksu6r"]
+resource_name = "movingplatform3"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(515, 509), Vector2(515, 243)]
+}
+
+[sub_resource type="Animation" id="Animation_eachr"]
+resource_name = "movingplatform4"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(785, 135), Vector2(785, 509)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_eachr"]
+_data = {
+&"RESET": SubResource("Animation_dqa6p"),
+&"movingplatform": SubResource("Animation_c3ytc"),
+&"movingplatform3": SubResource("Animation_ksu6r"),
+&"movingplatform4": SubResource("Animation_eachr")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diwod"]
+size = Vector2(94, 2)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uq4ul"]
+size = Vector2(112, 20)
+
+[sub_resource type="Animation" id="Animation_6tcq3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(333, 135)]
+}
+
+[sub_resource type="Animation" id="Animation_6co8m"]
+resource_name = "movingplatform2"
+length = 4.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(333, 135), Vector2(515, 135)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tbdge"]
+_data = {
+&"RESET": SubResource("Animation_6tcq3"),
+&"movingplatform2": SubResource("Animation_6co8m")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7wgwx"]
+size = Vector2(94, 2)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ldath"]
+size = Vector2(108, 2)
+
+[sub_resource type="Animation" id="Animation_tbdge"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(52, 199)]
+}
+
+[sub_resource type="Animation" id="Animation_my5wa"]
+resource_name = "coin floating1"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(52, 199), Vector2(52, 188)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r0kah"]
+_data = {
+&"RESET": SubResource("Animation_tbdge"),
+&"coin floating1": SubResource("Animation_my5wa")
+}
+
+[sub_resource type="Animation" id="Animation_q3ivc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(357, 199)]
+}
+
+[sub_resource type="Animation" id="Animation_srbim"]
+resource_name = "coin floating2"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(357, 199), Vector2(357, 188)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6kqj5"]
+_data = {
+&"RESET": SubResource("Animation_q3ivc"),
+&"coin floating2": SubResource("Animation_srbim")
+}
+
+[sub_resource type="Animation" id="Animation_r0kah"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1118, 472.00003)]
+}
+
+[sub_resource type="Animation" id="Animation_6kqj5"]
+resource_name = "coin floating3"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1118, 472.00003), Vector2(1118, 461)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xkm0r"]
+_data = {
+&"RESET": SubResource("Animation_r0kah"),
+&"coin floating3": SubResource("Animation_6kqj5")
+}
+
+[node name="minigame_2" type="Node2D" unique_id=1689094704]
+script = ExtResource("1_eachr")
+
+[node name="background" type="TextureRect" parent="." unique_id=241714307]
+offset_right = 1152.0
+offset_bottom = 648.0
+scale = Vector2(0.6857363, 0.6170825)
+texture = ExtResource("1_xdwh2")
+
+[node name="startplatform" type="StaticBody2D" parent="." unique_id=493208744]
+position = Vector2(34, 538)
+
+[node name="startplatformtexture" type="Sprite2D" parent="startplatform" unique_id=466048160]
+
+[node name="startplatformbody" type="CollisionShape2D" parent="startplatform" unique_id=1988022742]
+shape = SubResource("RectangleShape2D_yu5tm")
+
+[node name="endplatform2" type="StaticBody2D" parent="." unique_id=540212294]
+position = Vector2(1118, 509)
+
+[node name="endplatform2texture" type="Sprite2D" parent="endplatform2" unique_id=146124418]
+
+[node name="endplatform2body" type="CollisionShape2D" parent="endplatform2" unique_id=2071716009]
+shape = SubResource("RectangleShape2D_yu5tm")
+
+[node name="player" parent="." unique_id=1397679239 instance=ExtResource("2_ju4f3")]
+position = Vector2(59.000015, 460.00003)
+
+[node name="worldboundary" type="StaticBody2D" parent="." unique_id=1978222171]
+
+[node name="worldboundarybody" type="CollisionShape2D" parent="worldboundary" unique_id=1240809432]
+rotation = 1.5759382
+shape = SubResource("WorldBoundaryShape2D_yu5tm")
+
+[node name="killzone" parent="." unique_id=1384473206 instance=ExtResource("3_uiylj")]
+position = Vector2(628, 806)
+
+[node name="movingplatform1" type="StaticBody2D" parent="." unique_id=1893475739]
+position = Vector2(188, 506)
+
+[node name="movingplatform1texture" type="Sprite2D" parent="movingplatform1" unique_id=2128870662]
+texture = ExtResource("4_ksu6r")
+
+[node name="movingplatform1body" type="CollisionShape2D" parent="movingplatform1" unique_id=817454170]
+shape = SubResource("RectangleShape2D_0eh81")
+one_way_collision = true
+one_way_collision_margin = 8.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="movingplatform1" unique_id=2112543057]
+libraries/ = SubResource("AnimationLibrary_eachr")
+autoplay = &"movingplatform"
+
+[node name="checkpoint1" type="Area2D" parent="movingplatform1" unique_id=945849021]
+position = Vector2(0, -12)
+script = ExtResource("5_c3ytc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="movingplatform1/checkpoint1" unique_id=936638783]
+shape = SubResource("RectangleShape2D_diwod")
+
+[node name="movingplatform2" type="StaticBody2D" parent="." unique_id=1083673772]
+position = Vector2(333, 135)
+
+[node name="movingplatform2texture" type="Sprite2D" parent="movingplatform2" unique_id=1825478901]
+texture = ExtResource("4_ksu6r")
+
+[node name="movingplatform2body" type="CollisionShape2D" parent="movingplatform2" unique_id=1175940845]
+shape = SubResource("RectangleShape2D_uq4ul")
+one_way_collision = true
+one_way_collision_margin = 10.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="movingplatform2" unique_id=1995482615]
+libraries/ = SubResource("AnimationLibrary_tbdge")
+autoplay = &"movingplatform2"
+
+[node name="movingplatform3" type="StaticBody2D" parent="." unique_id=1268744572]
+position = Vector2(188, 506)
+
+[node name="movingplatform3texture" type="Sprite2D" parent="movingplatform3" unique_id=394549059]
+texture = ExtResource("4_ksu6r")
+
+[node name="movingplatform3body" type="CollisionShape2D" parent="movingplatform3" unique_id=1206215995]
+shape = SubResource("RectangleShape2D_0eh81")
+one_way_collision = true
+one_way_collision_margin = 10.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="movingplatform3" unique_id=419314804]
+libraries/ = SubResource("AnimationLibrary_eachr")
+autoplay = &"movingplatform3"
+
+[node name="checkpoint2" type="Area2D" parent="movingplatform3" unique_id=58725505]
+script = ExtResource("5_c3ytc")
+stage_number = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="movingplatform3/checkpoint2" unique_id=1788251499]
+position = Vector2(0, -12)
+shape = SubResource("RectangleShape2D_7wgwx")
+
+[node name="movingplatform4" type="StaticBody2D" parent="." unique_id=933356061]
+position = Vector2(188, 506)
+
+[node name="movingplatform4texture" type="Sprite2D" parent="movingplatform4" unique_id=661080414]
+texture = ExtResource("4_ksu6r")
+
+[node name="movingplatform4body" type="CollisionShape2D" parent="movingplatform4" unique_id=1745185642]
+shape = SubResource("RectangleShape2D_0eh81")
+one_way_collision = true
+one_way_collision_margin = 10.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="movingplatform4" unique_id=870129122]
+libraries/ = SubResource("AnimationLibrary_eachr")
+autoplay = &"movingplatform4"
+
+[node name="platform1" type="StaticBody2D" parent="." unique_id=1690536483]
+position = Vector2(52, 243)
+
+[node name="platform1texture" type="Sprite2D" parent="platform1" unique_id=424929821]
+
+[node name="platform1body" type="CollisionShape2D" parent="platform1" unique_id=1948806163]
+shape = SubResource("RectangleShape2D_uq4ul")
+one_way_collision = true
+one_way_collision_margin = 6.0
+
+[node name="platform2" type="StaticBody2D" parent="." unique_id=1710977799]
+position = Vector2(659, 509)
+
+[node name="platform2texture" type="Sprite2D" parent="platform2" unique_id=315365764]
+
+[node name="platform2body" type="CollisionShape2D" parent="platform2" unique_id=558564728]
+shape = SubResource("RectangleShape2D_uq4ul")
+one_way_collision = true
+one_way_collision_margin = 6.0
+
+[node name="platform3" type="StaticBody2D" parent="." unique_id=1882464016]
+position = Vector2(357, 243)
+
+[node name="platform3texture" type="Sprite2D" parent="platform3" unique_id=1184643494]
+
+[node name="platform3body" type="CollisionShape2D" parent="platform3" unique_id=311876929]
+shape = SubResource("RectangleShape2D_uq4ul")
+one_way_collision = true
+one_way_collision_margin = 6.0
+
+[node name="platform4" type="StaticBody2D" parent="." unique_id=1658650213]
+position = Vector2(930, 135)
+
+[node name="platform4texture" type="Sprite2D" parent="platform4" unique_id=945916841]
+
+[node name="platform4body" type="CollisionShape2D" parent="platform4" unique_id=365228471]
+shape = SubResource("RectangleShape2D_uq4ul")
+one_way_collision = true
+one_way_collision_margin = 6.0
+
+[node name="checkpoint3" type="Area2D" parent="platform4" unique_id=931747652]
+script = ExtResource("5_c3ytc")
+stage_number = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="platform4/checkpoint3" unique_id=708333362]
+position = Vector2(0, -12)
+shape = SubResource("RectangleShape2D_ldath")
+
+[node name="coin" parent="." unique_id=384409258 instance=ExtResource("5_dqa6p")]
+position = Vector2(52, 199)
+scale = Vector2(0.379, 0.379)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="coin" unique_id=655291324]
+libraries/ = SubResource("AnimationLibrary_r0kah")
+autoplay = &"coin floating1"
+
+[node name="coin2" parent="." unique_id=1284634471 instance=ExtResource("5_dqa6p")]
+position = Vector2(357, 199)
+scale = Vector2(0.379, 0.379)
+required_stage = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="coin2" unique_id=389021529]
+libraries/ = SubResource("AnimationLibrary_6kqj5")
+autoplay = &"coin floating2"
+
+[node name="coin3" parent="." unique_id=1254315847 instance=ExtResource("5_dqa6p")]
+position = Vector2(1118, 472.00003)
+scale = Vector2(0.379, 0.379)
+required_stage = 3
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="coin3" unique_id=424494141]
+libraries/ = SubResource("AnimationLibrary_xkm0r")
+autoplay = &"coin floating3"
+
+[node name="themedtimer" parent="." unique_id=683041476 instance=ExtResource("8_6tcq3")]
+position = Vector2(775.00006, 552)
+scale = Vector2(0.9129797, 0.9129797)

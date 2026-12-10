@@ -7,7 +7,7 @@
 size = Vector2(34, 175)
 
 [node name="player" type="CharacterBody2D" unique_id=1397679239]
-position = Vector2(614, 370)
+position = Vector2(617, 370)
 scale = Vector2(0.90423816, 0.59695387)
 script = ExtResource("1_g2els")
 
@@ -16,6 +16,6 @@ texture = ExtResource("1_3vyb7")
 
 [node name="playerbody" type="CollisionShape2D" parent="." unique_id=766776758]
 position = Vector2(-9.999878, 24.5)
-scale = Vector2(0.9999999, 0.9999999)
+scale = Vector2(0.9999998, 0.9999999)
 shape = SubResource("RectangleShape2D_yu5tm")
 one_way_collision_margin = 8.0

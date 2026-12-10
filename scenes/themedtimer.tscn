@@ -7,10 +7,10 @@
 script = ExtResource("1_1or6t")
 
 [node name="timer" type="RichTextLabel" parent="." unique_id=1184853224]
-offset_right = 693.0
-offset_bottom = 142.0
-scale = Vector2(0.63863045, 0.63863045)
-theme_override_colors/default_color = Color(0.31660512, 0.57628834, 0.87456334, 1)
+offset_right = 787.8502
+offset_bottom = 270.64972
+scale = Vector2(0.53944266, 0.53944266)
+theme_override_colors/default_color = Color(0.34282824, 0.30809966, 0.27223432, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_x = 5

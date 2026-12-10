@@ -4,9 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://cl5d8wj8bf2mo" path="res://assets/embassygamelevel2screen.png" id="1_xdwh2"]
 [ext_resource type="PackedScene" uid="uid://cpxandrg3l3d0" path="res://scenes/player.tscn" id="2_ju4f3"]
 [ext_resource type="PackedScene" uid="uid://ddqf6wue4nak4" path="res://scenes/killzone.tscn" id="3_uiylj"]
-[ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoiniconnew.png" id="4_ksu6r"]
 [ext_resource type="Script" uid="uid://s2jp5v0aarst" path="res://scripts/checkpoint.gd" id="5_c3ytc"]
 [ext_resource type="PackedScene" uid="uid://cw68aum5jd5xk" path="res://scenes/coin.tscn" id="5_dqa6p"]
+[ext_resource type="Texture2D" uid="uid://bxmvts4hj8pus" path="res://assets/embassygamelevel2backgroundremovedplatform.png" id="6_6tcq3"]
 [ext_resource type="PackedScene" uid="uid://c7wcp5ym2o7q5" path="res://scenes/themedtimer.tscn" id="8_6tcq3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yu5tm"]
@@ -265,6 +265,8 @@ texture = ExtResource("1_xdwh2")
 position = Vector2(34, 538)
 
 [node name="startplatformtexture" type="Sprite2D" parent="startplatform" unique_id=466048160]
+position = Vector2(1.1622906e-06, -5.722046e-06)
+scale = Vector2(0.6866666, 0.54000014)
 
 [node name="startplatformbody" type="CollisionShape2D" parent="startplatform" unique_id=1988022742]
 shape = SubResource("RectangleShape2D_yu5tm")
@@ -293,7 +295,9 @@ position = Vector2(628, 806)
 position = Vector2(188, 506)
 
 [node name="movingplatform1texture" type="Sprite2D" parent="movingplatform1" unique_id=2128870662]
-texture = ExtResource("4_ksu6r")
+position = Vector2(0, -4.7683716e-06)
+scale = Vector2(0.84, 0.79999995)
+texture = ExtResource("6_6tcq3")
 
 [node name="movingplatform1body" type="CollisionShape2D" parent="movingplatform1" unique_id=817454170]
 shape = SubResource("RectangleShape2D_0eh81")
@@ -315,7 +319,9 @@ shape = SubResource("RectangleShape2D_diwod")
 position = Vector2(333, 135)
 
 [node name="movingplatform2texture" type="Sprite2D" parent="movingplatform2" unique_id=1825478901]
-texture = ExtResource("4_ksu6r")
+position = Vector2(0, -6.499998)
+scale = Vector2(0.84, 0.45000002)
+texture = ExtResource("6_6tcq3")
 
 [node name="movingplatform2body" type="CollisionShape2D" parent="movingplatform2" unique_id=1175940845]
 shape = SubResource("RectangleShape2D_uq4ul")
@@ -330,7 +336,9 @@ autoplay = &"movingplatform2"
 position = Vector2(188, 506)
 
 [node name="movingplatform3texture" type="Sprite2D" parent="movingplatform3" unique_id=394549059]
-texture = ExtResource("4_ksu6r")
+position = Vector2(-8.016825e-06, -9)
+scale = Vector2(0.87999994, 0.54)
+texture = ExtResource("6_6tcq3")
 
 [node name="movingplatform3body" type="CollisionShape2D" parent="movingplatform3" unique_id=1206215995]
 shape = SubResource("RectangleShape2D_0eh81")
@@ -353,7 +361,9 @@ shape = SubResource("RectangleShape2D_7wgwx")
 position = Vector2(188, 506)
 
 [node name="movingplatform4texture" type="Sprite2D" parent="movingplatform4" unique_id=661080414]
-texture = ExtResource("4_ksu6r")
+position = Vector2(0, -3.5000038)
+scale = Vector2(0.7866674, 0.89)
+texture = ExtResource("6_6tcq3")
 
 [node name="movingplatform4body" type="CollisionShape2D" parent="movingplatform4" unique_id=1745185642]
 shape = SubResource("RectangleShape2D_0eh81")
@@ -368,6 +378,9 @@ autoplay = &"movingplatform4"
 position = Vector2(52, 243)
 
 [node name="platform1texture" type="Sprite2D" parent="platform1" unique_id=424929821]
+position = Vector2(0, 4.7683716e-06)
+scale = Vector2(1, 0.7199999)
+texture = ExtResource("6_6tcq3")
 
 [node name="platform1body" type="CollisionShape2D" parent="platform1" unique_id=1948806163]
 shape = SubResource("RectangleShape2D_uq4ul")
@@ -378,6 +391,9 @@ one_way_collision_margin = 6.0
 position = Vector2(659, 509)
 
 [node name="platform2texture" type="Sprite2D" parent="platform2" unique_id=315365764]
+position = Vector2(0, 3.8146973e-06)
+scale = Vector2(0.9066667, 0.7600001)
+texture = ExtResource("6_6tcq3")
 
 [node name="platform2body" type="CollisionShape2D" parent="platform2" unique_id=558564728]
 shape = SubResource("RectangleShape2D_uq4ul")
@@ -388,6 +404,9 @@ one_way_collision_margin = 6.0
 position = Vector2(357, 243)
 
 [node name="platform3texture" type="Sprite2D" parent="platform3" unique_id=1184643494]
+position = Vector2(0, 0.49999)
+scale = Vector2(0.96, 0.63000023)
+texture = ExtResource("6_6tcq3")
 
 [node name="platform3body" type="CollisionShape2D" parent="platform3" unique_id=311876929]
 shape = SubResource("RectangleShape2D_uq4ul")
@@ -398,6 +417,8 @@ one_way_collision_margin = 6.0
 position = Vector2(930, 135)
 
 [node name="platform4texture" type="Sprite2D" parent="platform4" unique_id=945916841]
+scale = Vector2(0.81333333, 0.64)
+texture = ExtResource("6_6tcq3")
 
 [node name="platform4body" type="CollisionShape2D" parent="platform4" unique_id=365228471]
 shape = SubResource("RectangleShape2D_uq4ul")

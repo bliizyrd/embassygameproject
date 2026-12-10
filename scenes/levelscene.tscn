@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dgd5o1otb7x50" path="res://scripts/levelscene.gd" id="1_lls68"]
 [ext_resource type="FontFile" uid="uid://cbyhdxqi5axgg" path="res://assets/Ubuntu/Ubuntu-Medium.ttf" id="3_17jo7"]
 [ext_resource type="Texture2D" uid="uid://fgj25hr861ya" path="res://assets/embassygamecoiniconnew.png" id="4_17jo7"]
+[ext_resource type="Texture2D" uid="uid://m6scj3lw7km6" path="res://assets/warioware_health_icon-removebg-preview.png" id="5_1d22a"]
 
 [sub_resource type="Animation" id="Animation_17jo7"]
 length = 0.001
@@ -118,3 +119,22 @@ texture = ExtResource("4_17jo7")
 [node name="coinicon5" type="TextureRect" parent="coiniconcontainer" unique_id=387619465]
 layout_mode = 2
 texture = ExtResource("4_17jo7")
+
+[node name="hearticoncontainer" type="HBoxContainer" parent="." unique_id=975292350]
+offset_left = 366.99997
+offset_top = 425.0
+offset_right = 675.0
+offset_bottom = 525.0
+scale = Vector2(0.69301367, 0.69301367)
+
+[node name="hearticon" type="TextureRect" parent="hearticoncontainer" unique_id=1011785711]
+layout_mode = 2
+texture = ExtResource("5_1d22a")
+
+[node name="hearticon2" type="TextureRect" parent="hearticoncontainer" unique_id=1743977529]
+layout_mode = 2
+texture = ExtResource("5_1d22a")
+
+[node name="hearticon3" type="TextureRect" parent="hearticoncontainer" unique_id=908661842]
+layout_mode = 2
+texture = ExtResource("5_1d22a")

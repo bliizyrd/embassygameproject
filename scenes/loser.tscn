@@ -1,7 +1,20 @@
 [gd_scene format=3 uid="uid://qsb2fit5sixm"]
 
+[ext_resource type="Script" uid="uid://dqcq13fimvay3" path="res://scripts/loser.gd" id="1_xht6v"]
+
 [node name="loser" type="Node2D" unique_id=1535215611]
+script = ExtResource("1_xht6v")
 
 [node name="loserscreenbackground" type="TextureRect" parent="." unique_id=659689010]
 offset_right = 1152.0
 offset_bottom = 648.0
+
+[node name="loserlabel" type="Label" parent="loserscreenbackground" unique_id=678661608]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="mainmenu" type="Button" parent="loserscreenbackground" unique_id=1769751894]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0

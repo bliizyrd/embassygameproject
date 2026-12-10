@@ -1,7 +1,72 @@
 [gd_scene format=3 uid="uid://c7gy1ciexippn"]
 
+[ext_resource type="Script" uid="uid://uox0frjl8nll" path="res://scripts/winner.gd" id="1_6vg2h"]
+[ext_resource type="Texture2D" uid="uid://c5gaankroatsx" path="res://assets/embassygamewinnerscreen.png" id="1_xirn5"]
+[ext_resource type="FontFile" uid="uid://fxvi1sdq45hj" path="res://assets/Ubuntu/Ubuntu-Regular.ttf" id="2_0fqbm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6vg2h"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6vg2h"]
+bg_color = Color(0.33333334, 0.33333334, 0.33333334, 1)
+border_color = Color(0.45064825, 0.4506483, 0.450648, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_osg38"]
+bg_color = Color(0.37036446, 0.3703645, 0.37036443, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
 [node name="winner" type="Node2D" unique_id=1148801942]
+script = ExtResource("1_6vg2h")
 
 [node name="winnerscreenbackground" type="TextureRect" parent="." unique_id=1077688662]
-offset_right = 1152.0
-offset_bottom = 648.0
+offset_right = 1680.0
+offset_bottom = 1050.0
+scale = Vector2(0.68571615, 0.6171267)
+texture = ExtResource("1_xirn5")
+
+[node name="winlabel" type="Label" parent="winnerscreenbackground" unique_id=196667200]
+layout_mode = 0
+offset_left = 481.24875
+offset_top = 82.64106
+offset_right = 1844.2488
+offset_bottom = 230.64105
+scale = Vector2(0.5379981, 0.8833743)
+theme_override_colors/font_color = Color(0.8452785, 0.60472995, 0.10935221, 1)
+theme_override_colors/font_shadow_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
+theme_override_colors/font_outline_color = Color(0.12225223, 0.12225223, 0.12225223, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 10
+theme_override_fonts/font = ExtResource("2_0fqbm")
+theme_override_font_sizes/font_size = 68
+text = "GLAD TIDINGS! We get to live a rich life now!!"
+
+[node name="mainmenu" type="Button" parent="winnerscreenbackground" unique_id=626945223]
+layout_mode = 0
+offset_left = 664.99817
+offset_top = 683.8142
+offset_right = 1076.9982
+offset_bottom = 784.8142
+theme_override_colors/font_color = Color(0.18000498, 0.18000484, 0.18000492, 1)
+theme_override_colors/font_focus_color = Color(0.5649615, 0.56496155, 0.5649626, 1)
+theme_override_colors/font_pressed_color = Color(0.3328807, 0.33288068, 0.33288068, 1)
+theme_override_colors/font_hover_color = Color(0.16924527, 0.1692453, 0.16924521, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.47788018, 0.47788012, 0.47788012, 1)
+theme_override_fonts/font = ExtResource("2_0fqbm")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxEmpty_6vg2h")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6vg2h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_osg38")
+text = "[MAIN MENU]"

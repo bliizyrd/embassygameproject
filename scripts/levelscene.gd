@@ -16,17 +16,22 @@ extends Node2D
 var time
 
 func _ready() -> void:
-	await Timer(4.0)
-	if Globalscript.retry:
+	
+	var was_retry = Globalscript.retry
+	if was_retry:
 		Globalscript.retry = false
 		Globalscript.lives -= 1
-		if Globalscript.lives <= 0:
-			get_tree().change_scene_to_file("res://scenes/loser.tscn")
-			return
+	
+	await Timer(4.0)
+	
+	if Globalscript.lives <= 0:
+		get_tree().change_scene_to_file("res://scenes/loser.tscn")
+		return
+	elif was_retry:
 		get_tree().change_scene_to_file("res://scenes/minigame_" + str(Globalscript.minigames_done) + ".tscn")
 		return
 	elif Globalscript.minigames_done < 2: 
-		Globalscript.minigames_done = max(Globalscript.minigames_done + 1, 1)
+		Globalscript.minigames_done += 1
 		get_tree().change_scene_to_file("res://scenes/minigame_" + str(Globalscript.minigames_done) + ".tscn")
 	elif Globalscript.coins >= 4:
 		get_tree().change_scene_to_file("res://scenes/winner.tscn")

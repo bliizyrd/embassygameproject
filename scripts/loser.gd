@@ -1,6 +1,8 @@
 extends Node2D
 
 func _ready() -> void:
+	Transitionscreen.transition()
+	await Transitionscreen.on_transition_finish
 	Globalscript.lives = 3
 	Globalscript.minigames_done = 0
 	Globalscript.coins = 0 

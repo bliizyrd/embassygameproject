@@ -22,7 +22,10 @@ func _ready() -> void:
 		Globalscript.retry = false
 		Globalscript.lives -= 1
 	
+	Transitionscreen.transition()
 	await Timer(4.0)
+	
+	
 	
 	if Globalscript.lives <= 0:
 		get_tree().change_scene_to_file("res://scenes/loser.tscn")

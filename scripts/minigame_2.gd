@@ -11,6 +11,7 @@ func reach_stage(n: int) -> void:
 	stage = max(stage, n)
 
 func _ready() -> void:
+	Transitionscreen.transition()
 	await themedtimer.Timer(duration)
 	_end_minigame(true)
 

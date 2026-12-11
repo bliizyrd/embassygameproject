@@ -8,6 +8,7 @@ var timer_end = false
 var finished = false
 
 func _ready() -> void:
+	Transitionscreen.transition()
 	await themedtimer.Timer(duration)
 	_end_minigame(true)
 

@@ -1,6 +1,25 @@
 [gd_scene format=3 uid="uid://qsb2fit5sixm"]
 
 [ext_resource type="Script" uid="uid://dqcq13fimvay3" path="res://scripts/loser.gd" id="1_xht6v"]
+[ext_resource type="Texture2D" uid="uid://f7pg1r4b60ms" path="res://assets/embassygameloserscreen.png" id="2_f5sew"]
+[ext_resource type="FontFile" uid="uid://fxvi1sdq45hj" path="res://assets/Ubuntu/Ubuntu-Regular.ttf" id="3_nlf5r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f5sew"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlf5r"]
+bg_color = Color(0.21960784, 0.42352942, 0, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f5sew"]
+bg_color = Color(0.38510686, 0.7119258, 1.92523e-07, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
 
 [node name="loser" type="Node2D" unique_id=1535215611]
 script = ExtResource("1_xht6v")
@@ -8,13 +27,41 @@ script = ExtResource("1_xht6v")
 [node name="loserscreenbackground" type="TextureRect" parent="." unique_id=659689010]
 offset_right = 1152.0
 offset_bottom = 648.0
+scale = Vector2(0.68560797, 0.6171019)
+texture = ExtResource("2_f5sew")
 
 [node name="loserlabel" type="Label" parent="loserscreenbackground" unique_id=678661608]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 7.292797
+offset_top = 810.23895
+offset_right = 876.2928
+offset_bottom = 887.23895
+scale = Vector2(0.94847727, 0.94847727)
+theme_override_colors/font_color = Color(0.21911493, 0.42461002, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.20392157, 0.20392157, 0.20392157, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 10
+theme_override_fonts/font = ExtResource("3_nlf5r")
+theme_override_font_sizes/font_size = 68
+text = "YOU LOST! Glory or nothing..."
 
 [node name="mainmenu" type="Button" parent="loserscreenbackground" unique_id=1769751894]
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 13.127035
+offset_top = 931.7747
+offset_right = 396.12704
+offset_bottom = 1007.7747
+theme_override_colors/font_color = Color(0.21960784, 0.42352942, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.34005764, 0.63342386, 0, 1)
+theme_override_colors/font_hover_color = Color(0.21960784, 0.42352942, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_nlf5r")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxEmpty_f5sew")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nlf5r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_f5sew")
+text = "[MAIN MENU]"
